@@ -1,4 +1,4 @@
-# LarkX Pro (`v0.5.0`)
+# LarkX Pro (`v0.5.1`)
 
 > 跨平台飞书全生态与飞书项目（Meegle）一体化命令行与 AI 工作站，集成多维表格双模 SQL、离线 .docx 样式保留精修、多格式附件精读、双栖 MCP 网关与本地 WebUI 控制台。
 
@@ -19,6 +19,6 @@
 - **baidu**：https://pan.baidu.com/s/1D0OkP_e-XAedj0KgeUHqxw（提取码：`iti1`）
 - **feishu**：https://my.feishu.cn/docx/UT3vdOP0foXEdtxj46dcIByTnsf
 
-## 更新日志 (`v0.5.0`)
+## 更新日志 (`v0.5.1`)
 
-LarkX Pro v0.5.0 正式发布：新增终端一键验真原地自更新（larkx update --apply）与 WebUI 新版本实时提醒横幅；跨产品溯源聚合检索升级至 9 大域，正式联动飞书项目（Meegle）工作项检索；AI 技能安装器扩展支持千问办公、Qoder、TRAE 等 11+ 主流桌面 AI 智能体宿主自动发现与零冲突挂载；同步升级底层飞书官方核心能力至 v1.0.101 稳定版，并同步更新五大 AI 平台官方规范技能与插件包。
+LarkX Pro v0.5.1 稳定增强版发布：修复本地 .docx 文档省略输出路径原地精修时的路径回写问题，确保云地双向同步与样式保留编辑稳定可靠；优化 MCP 文档更新对追加模式（mode: append）的兼容性与五大 AI 平台文档命令指引；完善 Windows 端自更新后的旧版备份自动清理与下载重定向安全校验；同步修复 WebUI 技能矩阵单宿主操作后的列表刷新、长文本排版与提示框交互体验。
